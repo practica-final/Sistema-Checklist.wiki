@@ -4,7 +4,7 @@
 
 **Finalización del Sprint:** Lunes 22 de Junio de 2020
 
-**Scrums diarios:** Lunes y Jueves 18hs; duración máxima 1 hora.
+**Scrums diarios:** Lunes y Viernes 18hs; duración máxima 1 hora.
 
 
 ## Milestone (Sprint N° 1)
@@ -18,7 +18,7 @@ Durante este primer Sprint se pretende llevar a cabo la programación de lo sigu
 
 **Scrum Diario:**
 
-* **Fecha y horario:** Lunes 08 de Junio de 2020 y Jueves 11 de Junio de 2020, 18hs; Lunes 15 de Junio de 2020 y Jueves 18 de Junio, 18hs.
+* **Fecha y horario:** Lunes 08 de Junio de 2020 y Viernes 12 de Junio de 2020, 18hs; Lunes 15 de Junio de 2020 y Viernes 19 de Junio, 18hs.
 * **Preguntas a realizar:**
 1. ¿Qué se hizo ayer?
 2. ¿Qué se hará hoy?
