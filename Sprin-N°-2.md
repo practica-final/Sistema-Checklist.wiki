@@ -19,8 +19,11 @@ Durante este segundo Sprint se pretende llevar a cabo la programación de lo sig
 
 **Scrum Diario:**
 
-**Fecha y horario:** Lunes 23 de Junio de 2020 y Viernes 26 de Julio de 2020, 18hs; Lunes 29 de Junio de 2020 y Viernes 03 de Julio, 18hs.
-Preguntas a realizar:
+* Fecha y horario: Lunes 23 de Junio de 2020 y Viernes 26 de Julio de 2020, 18hs; Lunes 29 de Junio de 2020 y Viernes 03 de Julio, 18hs.
+
+* Preguntas a realizar:
+
+
 **¿Qué se hizo ayer?**
 **¿Qué se hará hoy?**
 **¿Hay algo que impida realizar el trabajo?**
