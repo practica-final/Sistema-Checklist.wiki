@@ -2,7 +2,7 @@ Reunión de Planificación: Martes 23 de Junio de 2020, 18hs.
 
 **Inicio del Sprint:** Martes 23 de Junio de 2020
 
-**Finalización del Sprint:** Lunes 06 de Julio de 2020
+**Finalización del Sprint:** Viernes 10 de Julio de 2020
 
 **Scrums diarios:** Lunes y Viernes 18hs; duración máxima 1 hora.
 
