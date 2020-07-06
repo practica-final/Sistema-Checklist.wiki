@@ -24,26 +24,48 @@ Durante este segundo Sprint se pretende llevar a cabo la programación de lo sig
 * Preguntas a realizar:
 
 
-**¿Qué se hizo ayer?**
-**¿Qué se hará hoy?**
-**¿Hay algo que impida realizar el trabajo?**
+1. **¿Qué se hizo ayer?**
+2. **¿Qué se hará hoy?**
+3. **¿Hay algo que impida realizar el trabajo?**
 
 ***
 ## Reunión viernes 26/06/2020
-* Qué se realizó
+* **Qué se realizó**
+
 Se comenzó con la creación del fixture de Dominio de 'Vehículo'
 Se borraron los test
-* Qué se hará a partir de hoy
+
+* **Qué se hará a partir de hoy**
+
 Se avanzará con las clases de Dominio de 'Vehículo'
-* ¿Hay algo que impida realizar el trabajo?
+
+* **¿Hay algo que impida realizar el trabajo?**
+
 Por el momento, no hemos encontrado inconvenientes al redactar el código
 
 ## Reunión lunes 29/06/2020
-* Qué se realizó
+* **Qué se realizó**
+
 Se avanzó con la clase de Dominio de 'Vehículo' 
-* Qué se hará a partir de hoy
+
+* **Qué se hará a partir de hoy**
+
 Finalizar las clases pertenecientes a 'Vehículo'
-* ¿Hay algo que impida realizar el trabajo?
+
+* **¿Hay algo que impida realizar el trabajo?**
+
 Por el momento, no hemos encontrado problemas u obstáculos que nos impida realizar el trabajo
+
+## Reunión viernes 03/07/2020
+* **Qué se realizó**
+
+Se finalizó la clase 'Vehículo' del paquete 'Vehículo'
+
+* **Qué se hará a partir de hoy**
+ Se comenzarán y finalizarán las clases de 'VehículoRepository' y 'VehículoMenu' del paquete 'Vehículo'
+
+* **¿Hay algo que impida realizar el trabajo?**
+
+No hemos encontrado problemas que nos impidan poder continuar con nuestro trabajo
 
 
