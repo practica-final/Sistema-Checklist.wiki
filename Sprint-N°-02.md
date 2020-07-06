@@ -50,7 +50,7 @@ Se avanzó con la clase de Dominio de 'Vehículo'
 
 * **Qué se hará a partir de hoy**
 
-Finalizar las clases pertenecientes a 'Vehículo'
+Se debe finalizar la clase 'Vehículo' del paquete 'Vehículo'
 
 * **¿Hay algo que impida realizar el trabajo?**
 
@@ -62,10 +62,23 @@ Por el momento, no hemos encontrado problemas u obstáculos que nos impida reali
 Se finalizó la clase 'Vehículo' del paquete 'Vehículo'
 
 * **Qué se hará a partir de hoy**
- Se comenzarán y finalizarán las clases de 'VehículoRepository' y 'VehículoMenu' del paquete 'Vehículo'
+
+ Se comenzarán las clases de 'VehículoRepository' y 'VehículoMenu' del paquete 'Vehículo'
 
 * **¿Hay algo que impida realizar el trabajo?**
 
 No hemos encontrado problemas que nos impidan poder continuar con nuestro trabajo
 
 
+## Reunión lunes 06/07/2020
+* **Qué se realizó**
+
+Se avanzó con la creación de la clase de 'VehículoMenu' del paquete 'Vehículo'
+
+* **Qué se hará a partir de hoy**
+
+Finalizar con la programación de la clase 'VehículoMenu'
+
+* **¿Hay algo que impida realizar el trabajo?**
+
+No hay nada que nos impida continuar con nuestro trabajo
