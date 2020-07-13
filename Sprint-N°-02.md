@@ -106,11 +106,15 @@ Se mejoró la interacción entre los participantes del grupo, mejorando la comun
 
 **1. ¿Cómo fue el sprint pasado?**
 Hubo una mejora significativa en comparación con el sprint N° 1, logramos estar más en sintonía
+
 **2. ¿Qué problemas tuvimos?**
 Durante el tiempo del sprint no tuvimos ningún inconveniente
+
 **3. ¿Qué hicimos bien?**
 Acortamos el tiempo de sprint (en comparación al primero), se realizaron y modificaron los diagramas de clase, hubo mejora en la comunicación entre los participantes
+
 **4. ¿Qué queremos mejorar?**
 Durante el receso, tratar de agregar un scrum diario adicional al proyecto, y poder agregar una issue más a los futuros sprint's
+
 **5. ¿Qué vamos a hacer para conseguirlo?**
 Planificar el tiempo que se le va a dedicar individualmente para resolver la problemática
