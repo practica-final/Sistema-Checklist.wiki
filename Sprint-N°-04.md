@@ -17,3 +17,17 @@
 1. ¿Qué se hizo ayer?
 2. ¿Qué se hará hoy?
 3. ¿Hay algo que impida realizar el trabajo?
+
+# Reunión Lunes 17/08/202
+
+* Qué se realizó
+
+Se determinó comenzar con la revisión de las clases programadas hasta la fecha, debido a diversos errores de compilación previos que generan inconvenientes para la programación de las clases posteriores
+
+* Qué se hará a partir de hoy
+
+Se comenzará la revisión de la primer clase programada
+
+* ¿Hay algo que impida realizar el trabajo?
+
+No hemos encontrado nada que nos impida la realización del trabajo
