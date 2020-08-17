@@ -6,7 +6,7 @@
 
 **Scrums diarios:** Lunes y Jueves 18hs; duración máxima 1 hora.
 
-# Scrum Diarios
+## Scrum Diarios
 
 **Scrum Master:** Canio Diana Sofia
 
@@ -18,7 +18,7 @@
 2. ¿Qué se hará hoy?
 3. ¿Hay algo que impida realizar el trabajo?
 
-# Reunión Lunes 17/08/202
+## Reunión Lunes 17/08/2020
 
 * Qué se realizó
 
