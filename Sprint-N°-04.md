@@ -31,3 +31,19 @@ Se comenzará la revisión de la primer clase programada
 * ¿Hay algo que impida realizar el trabajo?
 
 No hemos encontrado nada que nos impida la realización del trabajo
+
+
+##Reunión Jueves 20/08/2020
+
+* Qué se realizó
+
+Se finalizó con la revisión y corrección de las clases de Operario
+
+* Qué se hará a partir de hoy
+
+Se seguirá con la revisión de las clases programadas faltantes.
+
+* ¿Hay algo que impida realizar el trabajo?
+
+No determinamos que haya ningún impedimento para continuar con el trabajo
+
