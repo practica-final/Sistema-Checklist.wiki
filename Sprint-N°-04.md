@@ -47,3 +47,18 @@ Se seguirá con la revisión de las clases programadas faltantes.
 
 No determinamos que haya ningún impedimento para continuar con el trabajo
 
+
+##Reunión Lunes 24/08/2020
+
+* Qué se realizó
+
+Se finalizó con la revisión y corrección de las clases de Vehículo
+
+* Qué se hará a partir de hoy
+
+Se finalizará con la revisión de las clases programadas faltantes
+
+* ¿Hay algo que impida realizar el trabajo?
+
+No encontramos ningún inconveniente que nos impida realizar el trabajo
+
