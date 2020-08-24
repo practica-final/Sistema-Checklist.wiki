@@ -33,7 +33,7 @@ Se comenzará la revisión de la primer clase programada
 No hemos encontrado nada que nos impida la realización del trabajo
 
 
-##Reunión Jueves 20/08/2020
+## Reunión Jueves 20/08/2020
 
 * Qué se realizó
 
@@ -48,7 +48,7 @@ Se seguirá con la revisión de las clases programadas faltantes.
 No determinamos que haya ningún impedimento para continuar con el trabajo
 
 
-##Reunión Lunes 24/08/2020
+## Reunión Lunes 24/08/2020
 
 * Qué se realizó
 
