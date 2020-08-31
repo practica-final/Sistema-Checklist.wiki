@@ -12,7 +12,7 @@
 
 **Scrum Diario:**
 
-* Fecha y horario: Lunes 17 de Agosto de 2020 y Jueves 20 de Agosto de 2020, 18hs; Lunes 24 de Agosto de 202, 18hs.
+* Fecha y horario: Lunes 17 de Agosto de 2020 y Jueves 20 de Agosto de 2020, 18hs; Lunes 24 de Agosto de 2020, 18hs.
 * Preguntas a realizar:
 1. ¿Qué se hizo ayer?
 2. ¿Qué se hará hoy?
