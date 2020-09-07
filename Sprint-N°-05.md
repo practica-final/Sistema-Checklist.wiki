@@ -54,7 +54,7 @@ Se comenzará con la creación de la clase 'EmpresaRepository'
 Por el momento no hemos encontrado inconvenientes para la realización del trabajo
 
 
-## Reunión Jueves 04/09/2020
+## Reunión Viernes 04/09/2020
 * **Qué se realizó**
 
 Se finalizó la creación de la clase 'EmpresaRepository'
