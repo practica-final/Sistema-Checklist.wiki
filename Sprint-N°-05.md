@@ -18,7 +18,7 @@ Durante este Sprint se pretende llevar a cabo la programación de lo siguiente:
 
 **Scrum Diario:**
 
-* Fecha y horario: Jueves 26 de Agosto de 2020; Martes 01 y Viernes 04 de Septiembre del 2020, 18hs; Martes 09 y Viernes 11 de Septiembre del 2020, 18hs.
+* Fecha y horario: Jueves 27 de Agosto de 2020; Martes 01 y Viernes 04 de Septiembre del 2020, 18hs; Martes 09 y Viernes 11 de Septiembre del 2020, 18hs.
 * Preguntas a realizar:
 1. ¿Qué se hizo ayer?
 2. ¿Qué se hará hoy?
@@ -26,7 +26,7 @@ Durante este Sprint se pretende llevar a cabo la programación de lo siguiente:
 
 
 ***
-## Reunión Jueves 26/07/2020
+## Reunión Jueves 27/08/2020
 * **Qué se realizó**
 
 Se determinó comenzar con la programación de la clase "Empresa"
@@ -38,3 +38,31 @@ Comenzar con la creación de las clases de "Empresa"
 * **¿Hay algo que impida realizar el trabajo?**
 
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
+
+
+## Reunión Martes 01/09/2020
+* **Qué se realizó**
+
+Se comenzó y finalizó con la creación de la clase 'Empresa'
+
+* **Qué se hará hoy**
+
+Se comenzará con la creación de la clase 'EmpresaRepository'
+
+* **¿Hay algo que impida realizar el trabajo?**
+
+Por el momento no hemos encontrado inconvenientes para la realización del trabajo
+
+
+## Reunión Jueves 04/09/2020
+* **Qué se realizó**
+
+Se finalizó la creación de la clase 'EmpresaRepository'
+
+* **Qué se hará hoy**
+
+Se comenzará con la creación de la clase 'EmpresaMenu'
+
+* **¿Hay algo que impida realizar el trabajo?**
+
+No hemos encontrado obstáculos para la realización del trabajo
