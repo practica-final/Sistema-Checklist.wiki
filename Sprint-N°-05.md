@@ -65,4 +65,18 @@ Se comenzará con la creación de la clase 'EmpresaMenu'
 
 * **¿Hay algo que impida realizar el trabajo?**
 
-No hemos encontrado obstáculos para la realización del trabajo
+Hemos tenidos problemas de horarios entre ambas partes.
+
+## Reunión Viernes 11/09/2020
+* Qué se realizó
+
+Se debe realizar los fixtures definidos anteriormente
+
+* Qué se hará hoy
+
+Se realizaran los fixture 'EmpresaCreate' y 'EmpresaTearDown'
+
+
+* ¿Hay algo que impida realizar el trabajo?
+
+Es posible que el proyecto se encuentre en stand by debido a los finales pendientes. se retomara cuando finalicen los examenes.
