@@ -10,7 +10,9 @@ Milestone (Sprint N° 06)
 Durante este Sprint se pretende llevar a cabo la programación de lo siguiente:
 
 Issue #3 - Carga de Checklist (finalizar con lo pendiente del Sprint 03)
+
 Issue #9 - Carga de layout's
+
 Scrum Master: Palomeque Ivan
 
 Scrum Diario:
