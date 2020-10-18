@@ -29,7 +29,7 @@ Preguntas a realizar:
 
 ¿Hay algo que impida realizar el trabajo?
 
-**Reunión Martes 29/09/20
+### Reunión Martes 29/09/20
 
 Qué se realizó
 Se determinó comenzar con las relaciones entre clases
@@ -40,7 +40,7 @@ Comenzar con la relación de operario a empresa
 ¿Hay algo que impida realizar el trabajo?
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
 
-**Reunión Viernes 02/10/20
+### Reunión Viernes 02/10/20
 
 Qué se realizó
 Se creo la relación entre operario y empresa
@@ -51,7 +51,7 @@ Comenzar con la digitalización del diagrama de clase, también se empezó a inv
 ¿Hay algo que impida realizar el trabajo?
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
 
-**Reunión Martes 06/10/20
+### Reunión Martes 06/10/20
 
 Qué se realizó
 Se digitalizo el diagrama de clases
@@ -62,7 +62,7 @@ Comenzar con la creación de la Clase Checklist
 ¿Hay algo que impida realizar el trabajo?
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
 
-**Reunión Viernes 09/10/20
+### Reunión Viernes 09/10/20
 
 Qué se realizó
 Se creo la clase Checklist
