@@ -7,7 +7,7 @@
 **Scrums diarios:** Martes y Viernes 18hs; duración máxima 1 hora.
 
 
-#Milestone (Sprint N° 06)
+# Milestone (Sprint N° 06)
 Durante este Sprint se pretende llevar a cabo la programación de lo siguiente:
 
 * Issue #3 - Carga de Checklist (finalizar con lo pendiente del Sprint 03)
