@@ -18,7 +18,7 @@ Scrum Master: Palomeque Ivan
 
 Scrum Diario:
 
-Fecha y horario: Martes 13, Viernes 16, Martes 20 y Viernes 23 de Octubre del 2020, 18hs.
+Fecha y horario: Martes 26, Viernes 30, Martes 3 y Viernes 6 de Noviembre del 2020, 18hs.
 Preguntas a realizar:
 
 ¿Qué se hizo ayer?
