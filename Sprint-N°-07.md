@@ -39,7 +39,7 @@ Comenzar con la carga de layouts
 
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
 
-### Reunión Viernes 20/09/20
+### Reunión Viernes 16/10/20
 
 * **Qué se realizó**
 
@@ -52,5 +52,35 @@ Continuar con los layout de las siguientes clases
 * **¿Hay algo que impida realizar el trabajo?**
 
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
+
+### Reunión Martes 20/10/20
+
+* **Qué se realizó**
+
+Se Creo el layout correspondiente a la clase Operario y Vehiculo
+
+* **Qué se hará hoy**
+
+Continuar con el layout de la clase restante
+
+* **¿Hay algo que impida realizar el trabajo?**
+
+Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
+
+
+### Reunión Martes 23/10/20
+
+* **Qué se realizó**
+
+Se Creo el layout correspondiente a la clase Checklist
+
+* **Qué se hará hoy**
+
+Corrección de errores de las clases restantes
+
+* **¿Hay algo que impida realizar el trabajo?**
+
+Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
+
 
 
