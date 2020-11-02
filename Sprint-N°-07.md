@@ -68,7 +68,7 @@ Continuar con el layout de la clase restante
 Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo
 
 
-### Reunión Martes 23/10/20
+### Reunión Viernes 23/10/20
 
 * **Qué se realizó**
 
