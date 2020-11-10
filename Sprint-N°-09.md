@@ -1,8 +1,8 @@
-Reunión de Planificación: lunes 09 de Diciembre de 2020, 18hs.
+Reunión de Planificación: lunes 09 de Noviembre de 2020, 18hs.
 
-Inicio del Sprint: lunes 09 de Diciembre de 2020
+Inicio del Sprint: lunes 09 de Noviembre de 2020
 
-Finalización del Sprint: Viernes 20 de Diciembre de 2020
+Finalización del Sprint: Viernes 20 de Noviembre de 2020
 
 Scrums diarios: Martes y Viernes 18hs; duración máxima 1 hora.
 
@@ -17,7 +17,7 @@ Durante este Sprint se pretende llevar a cabo lo siguiente:
 
 Scrum Diario:
 
-Fecha y horario: Martes 10, Viernes 13, Martes 17 y Viernes 20 de Diciembre del 2020, 18hs.
+Fecha y horario: Martes 10, Viernes 13, Martes 17 y Viernes 20 de Noviembre del 2020, 18hs.
 Preguntas a realizar:
 
 ¿Qué se hizo ayer?
