@@ -83,7 +83,7 @@ Fecha y horario: Martes 24, Viernes 27 de Noviembre. Martes 1, viernes 4 de Dici
 
    * Qué se hará hoy
 
-    Se agregara la función para que los reportes se guarden en PDF y a su vez se comenzara con la investigación de Ionic
+     Se agregara la función para que los reportes se guarden en PDF y a su vez se comenzara con la investigación de Ionic
 
    * ¿Hay algo que impida realizar el trabajo?
 
