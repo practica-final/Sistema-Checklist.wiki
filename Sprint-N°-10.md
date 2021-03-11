@@ -78,10 +78,13 @@ Fecha y horario: Martes 24, Viernes 27 de Noviembre. Martes 1, viernes 4 de Dici
 # Reunión Viernes 04/12/20
 
   * ¿Qué se realizó?
+
     Se cargo con éxito el reporte para la clase checklist.
 
    * Qué se hará hoy
+
     Se agregara la función para que los reportes se guarden en PDF y a su vez se comenzara con la investigación de Ionic
 
-   * ¿Hay algo que impida realizar el trabajo? Por el momento no se encontraron inconvenientes que nos impidieron realizar el trabajo
-      Tendremos un pequeño parate debido a los finales de diciembre.
+   * ¿Hay algo que impida realizar el trabajo?
+
+     Tendremos un pequeño parate debido a los finales de diciembre.
