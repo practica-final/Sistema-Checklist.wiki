@@ -12,11 +12,18 @@ Durante este Sprint se pretende llevar a cabo lo siguiente:
 * Creacion de Reportes en JasperReports
 
   Carga de reportes operario.
+
   carga de reportes checklist.
+
   carga de reportes empresa. 
+
   carga de reportes vehiculos.
 
+***
+
 Scrum Master: Canio Diana Sofía
+
+***
 
 Scrum Diario:
 
