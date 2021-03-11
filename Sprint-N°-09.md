@@ -70,6 +70,7 @@ Reunión Viernes 20/11/20
    *Se comenzó la investigación de la herramienta jasperReoports para la creación de reportes 
 
 Qué se hará hoy
+
    * Se realizaran algunas pruebas para poder cargar  
 
 ¿Hay algo que impida realizar el trabajo?
