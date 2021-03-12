@@ -6,7 +6,8 @@ Finalización del Sprint: Viernes 26 de Febrero de 2021
 
 Scrums diarios: Martes y Viernes 18hs; duración máxima 1 hora.
 
-Milestone (Sprint N° 12)
+# Milestone (Sprint N° 12)
+
 Durante este Sprint se pretende llevar a cabo lo siguiente:
 
 Implementación de Shiro
