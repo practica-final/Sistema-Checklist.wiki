@@ -26,7 +26,8 @@ Scrum Master: Canio Diana Sofía
 
 Scrum Diario:
 
-Fecha y horario: Martes 26, Viernes 29 de Enero. Martes 2, viernes 5 de Febrero del 2021, 18hs. Preguntas a realizar:
+Fecha y horario: Martes 26, Viernes 29 de Enero. Martes 2, viernes 5 de Febrero del 2021, 18hs. 
+Preguntas a realizar:
 
 ¿Qué se hizo ayer?
 
