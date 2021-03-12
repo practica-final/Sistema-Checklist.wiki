@@ -18,7 +18,11 @@ Investigacion de Shiro.
 Implementacion de Shiro.
 
 
+***
+
 Scrum Master: Canio Diana Sofía
+
+***
 
 Scrum Diario:
 
