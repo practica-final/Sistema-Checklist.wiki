@@ -20,7 +20,7 @@ implementación de Heroku
 
 ***
 
-Scrum Master: Canio Diana Sofía
+Scrum Master: Palomeque Ivan
 
 ***
 
