@@ -70,7 +70,7 @@ Fecha y horario: Martes 09, Viernes 12, Martes 16, viernes 19, Martes 22 y Viern
 
  * ¿Qué se hará hoy?
 
-   Se empezara con la investigacion de Heroku
+   Se empezara con la investigación de Heroku
 
  * ¿Hay algo que impida realizar el trabajo?
 
