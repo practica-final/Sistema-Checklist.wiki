@@ -6,7 +6,7 @@ Finalización del Sprint: Miercoles 17 de Marzo de 2021
 
 Scrums diarios: Lunes y Miercoles 18hs; duración máxima 1 hora.
 
-# Milestone (Sprint N° 12)
+# Milestone (Sprint N° 13)
 
 Durante este Sprint se pretende llevar a cabo lo siguiente:
 
