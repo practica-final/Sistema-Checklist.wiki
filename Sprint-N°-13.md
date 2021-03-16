@@ -80,11 +80,11 @@ Fecha y horario: Lunes 01, Miercoles 03, Lunes 08, Miercoles 10, Lunes 15 y Mier
 
  * ¿Qué se realizó?
 
-   --------------
+   en ionic se creo la funcion crear checklist
 
  * Qué se hará hoy
 
-   ----------
+   se realizaran mejoras de codigo
 
  * ¿Hay algo que impida realizar el trabajo?
 
@@ -94,15 +94,15 @@ Fecha y horario: Lunes 01, Miercoles 03, Lunes 08, Miercoles 10, Lunes 15 y Mier
 
  * ¿Qué se realizó?
 
-   --------------
+   Se modifico la lista de checklist
 
  * ¿Qué se hará hoy?
 
-   -------------------
+   se terminaran de hacer modificaciones en el codigo principal y de ionic
 
  * ¿Hay algo que impida realizar el trabajo?
 
-   --------------------
+   Por el momento no hemos encontrado inconvenientes que nos impidan realizar el trabajo.
 
 # Reunión Miercoles 17/03/21
 
